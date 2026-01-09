@@ -20,8 +20,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Next.js Boilerplate",
-  description: "Production-ready Next.js boilerplate with TypeScript, Tailwind CSS, and Radix UI",
+  title: "Pharma Export EU | European Pharmaceutical Distribution",
+  description: "Trusted pharmaceutical re-export solutions across Europe. Professional distribution services for the pharmaceutical industry with comprehensive European market coverage.",
 };
 
 export default function RootLayout({
@@ -38,22 +38,18 @@ export default function RootLayout({
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
         <QueryProvider>
-          <AuthProvider>
-            <ThemeProvider
-              attribute="class"
-              defaultTheme="light"
-              enableSystem
-              disableTransitionOnChange
-            >
-              <TooltipProvider>
-                <LayoutProtection>
-                  {children}
-                </LayoutProtection>
-                <Toaster />
-                <Sonner />
-              </TooltipProvider>
-            </ThemeProvider>
-          </AuthProvider>
+          <ThemeProvider
+            attribute="class"
+            defaultTheme="light"
+            enableSystem
+            disableTransitionOnChange
+          >
+            <TooltipProvider>
+              {children}
+              <Toaster />
+              <Sonner />
+            </TooltipProvider>
+          </ThemeProvider>
         </QueryProvider>
       </body>
     </html>
